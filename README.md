@@ -7,8 +7,8 @@
 
 GitHub に慣れていなくても大丈夫です。次のどちらかの方法で入手できます。
 
-- **ダウンロードする：**[こちらをクリック](https://zenodo.org/records/25161027/files/llm-gengo-kakuritsu-SKILL-v1.0.md?download=1)すると、ファイルがそのまま保存されます。
-- **中身をコピーする：**このページの下にあるファイル一覧から `SKILL.md` を開き、右上のコピーボタン（「Copy raw file」）を押すと、全文がコピーされます。
+- **ダウンロードする**：[こちらをクリック](https://zenodo.org/records/25161027/files/llm-gengo-kakuritsu-SKILL-v1.0.md?download=1)すると、ファイルがそのまま保存されます。
+- **中身をコピーする**：このページの下にあるファイル一覧から `SKILL.md` を開き、右上のコピーボタン（「Copy raw file」）を押すと、全文がコピーされます。
 
 ほかのファイル（`README.md`、`CITATION.cff`、`LICENSE`）は説明用なので、ダウンロードする必要はありません。
 
