@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "この資料を参考にされた場合は、以下を挙げていただけると幸いです。"
+title: "LLMで言語の確率を測るときの手引き（落とし穴メモ）"
+authors:
+  - family-names: Liu
+    given-names: Chang
+version: v1.0
+date-released: 2026-12-14
+doi: 10.5281/zenodo.25161027
+license: CC-BY-4.0
+repository-code: "https://github.com/Zaetkyl/llm-gengo-kakuritsu"
+keywords:
+  - 言語モデル
+  - サプライザル
+  - surprisal
+  - language models
+  - tokenization
+  - linguistics
